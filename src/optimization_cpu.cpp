@@ -15,7 +15,7 @@
 #include <cblas.h>
 #include <limits>
 #include <vector>
-
+// The CPU reference uses the CBLAS interface to call the CPU BLAS library.
 namespace {
 
 // CBLAS SGEMM operates on float; the reference buffers use bfloat16 storage.
